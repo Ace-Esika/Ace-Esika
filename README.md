@@ -16,8 +16,8 @@
 <tr>
 <td width="58%" valign="top">
 
-<h3>Hi! 👋 I'm Ace-Esika 🖤</h3>
-<i>AI / ML engineer · Backend developer · Cat person 🐾</i>
+<h3>Hi! I'm Ace-Esika 🖤</h3>
+<i>AI / ML engineer · Backend developer 🐾</i>
 
 </td>
 <td width="42%" align="center" valign="middle">
@@ -39,11 +39,11 @@
 </td>
 <td valign="top">
 <p>
-🎓 Computer Science graduate from <b>American International University-Bangladesh</b> with a strong interest in
+Computer Science graduate from <b>American International University-Bangladesh</b> with a strong interest in
 <b>Artificial Intelligence</b>, <b>Machine Learning</b>, and <b>Natural Language Processing</b>.
 </p>
 <p>
-🐍 Experienced in Python, backend development, and AI-driven applications, with hands-on experience building
+Experienced in Python, backend development, and AI-driven applications, with hands-on experience building
 <b>RAG-based systems</b> and working with modern machine learning frameworks and tools.
 </p>
 </td>
