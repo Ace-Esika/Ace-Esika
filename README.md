@@ -115,11 +115,11 @@
 </p>
 
 <!-- ===================== ACTIVITY ===================== -->
-<h2>🔥 Activity</h2>
+<!--<h2>🔥 Activity</h2>
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ace-Esika&theme=2077" width="100%" alt="Ace-Esika contribution graph" />
-</p>
+</p> 
 
 <!-- ===================== VISITOR COUNTER ===================== -->
 <h2>🧋 Visitor counter</h2>
