@@ -1,6 +1,6 @@
 <!-- ===================== BANNER ===================== -->
 <p align="center">
-  <img src="https://i.pinimg.com/originals/d2/d8/4a/d2d84af7e4c6b6c33a606d3127f4d31e.gif" width="100%" alt="Anime eyes banner" />
+  <img src="https://wsrv.nl/?url=i.pinimg.com/originals/d2/d8/4a/d2d84af7e4c6b6c33a606d3127f4d31e.gif&w=960&h=300&fit=cover&a=center&n=-1&output=gif" width="100%" alt="Anime eyes banner" />
 </p>
 
 <h1 align="center">🂡 Ace-Esika 🂡</h1>
@@ -32,15 +32,8 @@
 <table>
 <tr>
 <td width="160" valign="top">
-  <pre>
-┌─────────┐
-│ A       │
-│  /\_/\  │
-│ ( o.o ) │
-│    ♠    │
-│       A │
-└─────────┘
-</pre>
+  <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/2c49dedf-feb4-4647-9103-aba244abb2f4/d8s63p3-c017128a-3c74-4087-99dd-982405cc301e.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8yYzQ5ZGVkZi1mZWI0LTQ2NDctOTEwMy1hYmEyNDRhYmIyZjQvZDhzNjNwMy1jMDE3MTI4YS0zYzc0LTQwODctOTlkZC05ODI0MDVjYzMwMWUuanBnIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.1ygpZ2wM8VVam_Q6Or8FVdu6r2E2Fnk8HjEmIkNgad4" width="150" alt="Ace of Spades card" />
+  <br/><sub>Art by <a href="https://www.deviantart.com/krishanson/art/Ace-of-Spades-531043383">krishanson</a></sub>
 </td>
 <td valign="top">
 <ul>
