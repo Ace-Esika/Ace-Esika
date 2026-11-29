@@ -1,7 +1,9 @@
-<<!-- ===================== BANNER ===================== -->
+<!-- ===================== BANNER ===================== -->
 <p align="center">
-  <img src="./assets/eyes-banner.svg" width="100%" alt="Ace-Esika banner: blinking golden eyes" />
+  <img src="https://i.pinimg.com/originals/d2/d8/4a/d2d84af7e4c6b6c33a606d3127f4d31e.gif" width="100%" alt="Anime eyes banner" />
 </p>
+
+<h1 align="center">🂡 Ace-Esika 🂡</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F7A8C4&center=true&vCenter=true&width=520&lines=Hi!+I'm+Ace-Esika+%F0%9F%8C%B8;C%23+%7C+Python+%7C+PHP+%7C+Data+Science;Coding+by+day%2C+anime+by+night+%E2%9C%A8" alt="Typing SVG" />
