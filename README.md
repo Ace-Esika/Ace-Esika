@@ -40,8 +40,12 @@ Experienced in Python, backend development, and AI-driven applications, with han
 <p align="center">
   <img src="https://count.getloli.com/@Ace-Esika?theme=moebooru" alt="Visitor counter" />
 </p>
-
-
+<!--a -->
+<p align="center">
+  <img src="https://api.iconify.design/mdi/paw.svg?color=%23FF1E3C" width="20" alt="paw" />
+  ─────── 🖤 ─────── 🂡 ─────── 🖤 ───────
+  <img src="https://api.iconify.design/mdi/paw.svg?color=%23FF1E3C" width="20" alt="paw" />
+</p>
 <!-- ===================== SKILLS ===================== -->
 
 <p align="center">🐾 ─────── 🐱 ─────── 🂡 ─────── 🐈 ─────── 🐾</p>
