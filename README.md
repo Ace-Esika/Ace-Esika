@@ -41,24 +41,6 @@ Experienced in Python, backend development, and AI-driven applications, with han
   <img src="https://count.getloli.com/@Ace-Esika?theme=moebooru" alt="Visitor counter" />
 </p>
 
-<!-- ===================== VISITOR COUNTER ===================== -->
-<h2>🧋 Visitor counter</h2>
-
-<table>
-<tr>
-<td width="50%" valign="middle">
-
-```
-People who visited my profile :3
-Hehe~ another visitor has been caught.
-```
-
-</td>
-<td width="50%" align="center" valign="middle">
-  <img src="https://count.getloli.com/@Ace-Esika?theme=moebooru" alt="Visitor counter" />
-</td>
-</tr>
-</table>
 
 <!-- ===================== SKILLS ===================== -->
 
