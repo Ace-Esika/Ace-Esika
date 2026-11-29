@@ -34,7 +34,27 @@
 </tr>
 </table>
 
+<!-- ===================== VISITOR COUNTER ===================== -->
+<h2>🧋 Visitor counter</h2>
+
+<table>
+<tr>
+<td width="50%" valign="middle">
+
+```
+People who visited my profile :3
+Hehe~ another visitor has been caught.
+```
+
+</td>
+<td width="50%" align="center" valign="middle">
+  <img src="https://count.getloli.com/@Ace-Esika?theme=moebooru" alt="Visitor counter" />
+</td>
+</tr>
+</table>
+
 <!-- ===================== SKILLS ===================== -->
+
 <p align="center">🐾 ─────── 🐱 ─────── 🂡 ─────── 🐈 ─────── 🐾</p>
 
 <h2>🐾 Skills</h2>
@@ -121,24 +141,7 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ace-Esika&theme=2077" width="100%" alt="Ace-Esika contribution graph" />
 </p> 
 
-<!-- ===================== VISITOR COUNTER ===================== -->
-<h2>🧋 Visitor counter</h2>
 
-<table>
-<tr>
-<td width="50%" valign="middle">
-
-```
-People who visited my profile :3
-Hehe~ another visitor has been caught.
-```
-
-</td>
-<td width="50%" align="center" valign="middle">
-  <img src="https://count.getloli.com/@Ace-Esika?theme=moebooru" alt="Visitor counter" />
-</td>
-</tr>
-</table>
 
 <!-- ===================== CONTACT ===================== -->
 <p align="center">🐾 ─────── 🐱 ─────── 🂡 ─────── 🐈 ─────── 🐾</p>
