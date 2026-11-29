@@ -37,9 +37,9 @@ Experienced in Python, backend development, and AI-driven applications, with han
 <!-- ===================== VISITOR COUNTER ===================== -->
 <h2>🧋 Visitor counter</h2>
 
-<!--<table>
+<table>
 <tr>
-<td width="50%" valign="middle">
+<!--<td width="50%" valign="middle">
 
 ```
 People who visited my profile :3
