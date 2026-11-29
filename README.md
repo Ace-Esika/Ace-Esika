@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=520&lines=Hi!+%F0%9F%91%8B+I'm+Ace-Esika+%F0%9F%96%A4;C%23+%7C+Python+%7C+PHP+%7C+Data+Science;Coding+by+day%2C+anime+by+night+%E2%9C%A8" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=520&lines=Hi!+%F0%9F%91%8B+I'm+Ace-Esika+%F0%9F%96%A4;AI+%7C+Machine+Learning+%7C+NLP+%7C+RAG;Coding+by+day%2C+anime+by+night+%E2%9C%A8" alt="Typing SVG" />
 </p>
 
 <!-- ===================== INTRO ===================== -->
@@ -17,7 +17,7 @@
 <td width="58%" valign="top">
 
 <h3>Hi! 👋 I'm Ace-Esika 🖤</h3>
-<i>Student developer · Data science explorer · Cat person 🐾</i>
+<i>AI / ML engineer · Backend developer · Cat person 🐾</i>
 
 </td>
 <td width="42%" align="center" valign="middle">
@@ -38,25 +38,59 @@
   <br/><sub>Art by <a href="https://www.deviantart.com/krishanson/art/Ace-of-Spades-531043383">krishanson</a></sub>
 </td>
 <td valign="top">
-<ul>
-  <li><b>Name:</b> [YOUR NAME]</li>
-  <li><b>From:</b> [YOUR COUNTRY]</li>
-  <li><b>Studying:</b> [YOUR UNIVERSITY / SUBJECT]</li>
-  <li><b>Interests:</b> Web Development, Data Science, Computer Vision</li>
-  <li><b>Hobbies:</b> Anime, cats, [HOBBY]</li>
-  <li><b>Languages:</b> [LANGUAGES YOU SPEAK]</li>
-</ul>
+<p>
+🎓 Computer Science graduate from <b>American International University-Bangladesh</b> with a strong interest in
+<b>Artificial Intelligence</b>, <b>Machine Learning</b>, and <b>Natural Language Processing</b>.
+</p>
+<p>
+🐍 Experienced in Python, backend development, and AI-driven applications, with hands-on experience building
+<b>RAG-based systems</b> and working with modern machine learning frameworks and tools.
+</p>
 </td>
 </tr>
 </table>
 
-<!-- ===================== TECH STACK ===================== -->
+<!-- ===================== SKILLS ===================== -->
 <p align="center">🐾 ─────── 🐱 ─────── 🂡 ─────── 🐈 ─────── 🐾</p>
 
-<h2>⚔️ Tech stack</h2>
+<h2>🐾 Skills</h2>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,python,opencv,php,html,css,js,mysql,git,github,vscode&perline=12&theme=dark" alt="Tech stack" />
+<h4>💻 Programming Languages</h4>
+<p>
+  <img src="https://img.shields.io/badge/C%2B%2B-ffd6e7?style=for-the-badge&logo=cplusplus&logoColor=1a1a1a" alt="C++" />
+  <img src="https://img.shields.io/badge/C%23-ffd6e7?style=for-the-badge&logo=dotnet&logoColor=1a1a1a" alt="C#" />
+  <img src="https://img.shields.io/badge/Java-ffd6e7?style=for-the-badge&logo=openjdk&logoColor=1a1a1a" alt="Java" />
+  <img src="https://img.shields.io/badge/Python-ffd6e7?style=for-the-badge&logo=python&logoColor=1a1a1a" alt="Python" />
+  <img src="https://img.shields.io/badge/R-ffd6e7?style=for-the-badge&logo=r&logoColor=1a1a1a" alt="R" />
+  <img src="https://img.shields.io/badge/PHP-ffd6e7?style=for-the-badge&logo=php&logoColor=1a1a1a" alt="PHP" />
+  <img src="https://img.shields.io/badge/Bash-ffd6e7?style=for-the-badge&logo=gnubash&logoColor=1a1a1a" alt="Bash" />
+  <img src="https://img.shields.io/badge/Assembly-ffd6e7?style=for-the-badge" alt="Assembly" />
+</p>
+
+<h4>🤖 AI / ML &amp; Data Science</h4>
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-e3d5ff?style=for-the-badge&logo=pytorch&logoColor=1a1a1a" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/TensorFlow-e3d5ff?style=for-the-badge&logo=tensorflow&logoColor=1a1a1a" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/Keras-e3d5ff?style=for-the-badge&logo=keras&logoColor=1a1a1a" alt="Keras" />
+  <img src="https://img.shields.io/badge/Scikit--learn-e3d5ff?style=for-the-badge&logo=scikitlearn&logoColor=1a1a1a" alt="Scikit-learn" />
+  <img src="https://img.shields.io/badge/Pandas-e3d5ff?style=for-the-badge&logo=pandas&logoColor=1a1a1a" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-e3d5ff?style=for-the-badge&logo=numpy&logoColor=1a1a1a" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Matplotlib-e3d5ff?style=for-the-badge" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Seaborn-e3d5ff?style=for-the-badge" alt="Seaborn" />
+  <img src="https://img.shields.io/badge/HuggingFace-e3d5ff?style=for-the-badge&logo=huggingface&logoColor=1a1a1a" alt="HuggingFace" />
+</p>
+
+<h4>🧩 Frameworks &amp; Technologies</h4>
+<p>
+  <img src="https://img.shields.io/badge/Frappe-d4f5e9?style=for-the-badge" alt="Frappe" />
+  <img src="https://img.shields.io/badge/Django-d4f5e9?style=for-the-badge&logo=django&logoColor=1a1a1a" alt="Django" />
+  <img src="https://img.shields.io/badge/ERPNext-d4f5e9?style=for-the-badge" alt="ERPNext" />
+</p>
+
+<h4>🗄️ Databases</h4>
+<p>
+  <img src="https://img.shields.io/badge/SQL_Server-d6ecff?style=for-the-badge&logo=microsoftsqlserver&logoColor=1a1a1a" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/MySQL-d6ecff?style=for-the-badge&logo=mysql&logoColor=1a1a1a" alt="MySQL" />
 </p>
 
 <!-- ===================== PROJECTS ===================== -->
