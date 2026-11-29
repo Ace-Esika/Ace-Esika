@@ -135,10 +135,11 @@ Experienced in Python, backend development, and AI-driven applications, with han
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ace-Esika&theme=2077" width="100%" alt="Ace-Esika contribution graph" />
 </p> 
 
-<!-- ===================== CAT ===================== -->
+<!-- ===================== CAT ===================== 
 <p align="center">
-  <img src="https://lottiefiles.com/free-animation/le-petit-chat-cat-noir-NY18MEMwbZ" width="100%" alt="cat walking" />
-</p>
+  <img src="link" width="100%" alt="cat walking" />
+</p> 
+-->
 
 <!-- ===================== CONTACT ===================== -->
 
