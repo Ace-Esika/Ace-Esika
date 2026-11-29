@@ -6,25 +6,12 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=520&lines=Hi!+%F0%9F%91%8B+I'm+Ace-Esika+%F0%9F%96%A4;AI+%7C+Machine+Learning+%7C+NLP+%7C+RAG;Coding+by+day%2C+anime+by+night+%E2%9C%A8" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=520&lines=Hi!+I'm+Ace-Esika+%F0%9F%96%A4;AI+%7C+Machine+Learning+%7C+NLP+%7C+RAG;Probably+debugging+something..." alt="Typing SVG" />
 </p>
 
 <!-- ===================== INTRO ===================== -->
-<table>
-<tr>
-<td width="58%" valign="top">
-
-<h3>Hi! 👋 I'm Ace-Esika 🖤</h3>
+<h3>Hi! I'm Ace-Esika 🖤</h3>
 <i>AI / ML engineer · Backend developer · Cat person 🐾</i>
-
-</td>
-<td width="42%" align="center" valign="middle">
-  <img src="https://github.com/Ace-Esika.png" width="70" style="border-radius:50%" alt="avatar" />
-  <br/><b>Ace-Esika</b>
-  <br/><sub><i>Probably debugging something...</i></sub>
-</td>
-</tr>
-</table>
 
 <!-- ===================== ABOUT ===================== -->
 <h2>🍵 About me</h2>
@@ -52,42 +39,42 @@
 
 <h2>🐾 Skills</h2>
 
-<h4>💻 Programming Languages</h4>
+<h4>🐈‍⬛ Programming Languages</h4>
 <p>
-  <img src="https://img.shields.io/badge/C%2B%2B-ffd6e7?style=for-the-badge&logo=cplusplus&logoColor=1a1a1a" alt="C++" />
-  <img src="https://img.shields.io/badge/C%23-ffd6e7?style=for-the-badge&logo=dotnet&logoColor=1a1a1a" alt="C#" />
-  <img src="https://img.shields.io/badge/Java-ffd6e7?style=for-the-badge&logo=openjdk&logoColor=1a1a1a" alt="Java" />
-  <img src="https://img.shields.io/badge/Python-ffd6e7?style=for-the-badge&logo=python&logoColor=1a1a1a" alt="Python" />
-  <img src="https://img.shields.io/badge/R-ffd6e7?style=for-the-badge&logo=r&logoColor=1a1a1a" alt="R" />
-  <img src="https://img.shields.io/badge/PHP-ffd6e7?style=for-the-badge&logo=php&logoColor=1a1a1a" alt="PHP" />
-  <img src="https://img.shields.io/badge/Bash-ffd6e7?style=for-the-badge&logo=gnubash&logoColor=1a1a1a" alt="Bash" />
-  <img src="https://img.shields.io/badge/Assembly-ffd6e7?style=for-the-badge" alt="Assembly" />
+  <img src="https://img.shields.io/badge/C%2B%2B-1a0f24?style=for-the-badge&logo=cplusplus&logoColor=E0B0FF" alt="C++" />
+  <img src="https://img.shields.io/badge/C%23-1a0f24?style=for-the-badge&logo=dotnet&logoColor=E0B0FF" alt="C#" />
+  <img src="https://img.shields.io/badge/Java-1a0f24?style=for-the-badge&logo=openjdk&logoColor=E0B0FF" alt="Java" />
+  <img src="https://img.shields.io/badge/Python-1a0f24?style=for-the-badge&logo=python&logoColor=E0B0FF" alt="Python" />
+  <img src="https://img.shields.io/badge/R-1a0f24?style=for-the-badge&logo=r&logoColor=E0B0FF" alt="R" />
+  <img src="https://img.shields.io/badge/PHP-1a0f24?style=for-the-badge&logo=php&logoColor=E0B0FF" alt="PHP" />
+  <img src="https://img.shields.io/badge/Bash-1a0f24?style=for-the-badge&logo=gnubash&logoColor=E0B0FF" alt="Bash" />
+  <img src="https://img.shields.io/badge/Assembly-1a0f24?style=for-the-badge" alt="Assembly" />
 </p>
 
-<h4>🤖 AI / ML &amp; Data Science</h4>
+<h4>🔮 AI / ML &amp; Data Science</h4>
 <p>
-  <img src="https://img.shields.io/badge/PyTorch-e3d5ff?style=for-the-badge&logo=pytorch&logoColor=1a1a1a" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/TensorFlow-e3d5ff?style=for-the-badge&logo=tensorflow&logoColor=1a1a1a" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/Keras-e3d5ff?style=for-the-badge&logo=keras&logoColor=1a1a1a" alt="Keras" />
-  <img src="https://img.shields.io/badge/Scikit--learn-e3d5ff?style=for-the-badge&logo=scikitlearn&logoColor=1a1a1a" alt="Scikit-learn" />
-  <img src="https://img.shields.io/badge/Pandas-e3d5ff?style=for-the-badge&logo=pandas&logoColor=1a1a1a" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-e3d5ff?style=for-the-badge&logo=numpy&logoColor=1a1a1a" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Matplotlib-e3d5ff?style=for-the-badge" alt="Matplotlib" />
-  <img src="https://img.shields.io/badge/Seaborn-e3d5ff?style=for-the-badge" alt="Seaborn" />
-  <img src="https://img.shields.io/badge/HuggingFace-e3d5ff?style=for-the-badge&logo=huggingface&logoColor=1a1a1a" alt="HuggingFace" />
+  <img src="https://img.shields.io/badge/PyTorch-1a0f24?style=for-the-badge&logo=pytorch&logoColor=E0B0FF" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/TensorFlow-1a0f24?style=for-the-badge&logo=tensorflow&logoColor=E0B0FF" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/Keras-1a0f24?style=for-the-badge&logo=keras&logoColor=E0B0FF" alt="Keras" />
+  <img src="https://img.shields.io/badge/Scikit--learn-1a0f24?style=for-the-badge&logo=scikitlearn&logoColor=E0B0FF" alt="Scikit-learn" />
+  <img src="https://img.shields.io/badge/Pandas-1a0f24?style=for-the-badge&logo=pandas&logoColor=E0B0FF" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-1a0f24?style=for-the-badge&logo=numpy&logoColor=E0B0FF" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Matplotlib-1a0f24?style=for-the-badge" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Seaborn-1a0f24?style=for-the-badge" alt="Seaborn" />
+  <img src="https://img.shields.io/badge/HuggingFace-1a0f24?style=for-the-badge&logo=huggingface&logoColor=E0B0FF" alt="HuggingFace" />
 </p>
 
-<h4>🧩 Frameworks &amp; Technologies</h4>
+<h4>🧸 Frameworks &amp; Technologies</h4>
 <p>
-  <img src="https://img.shields.io/badge/Frappe-d4f5e9?style=for-the-badge" alt="Frappe" />
-  <img src="https://img.shields.io/badge/Django-d4f5e9?style=for-the-badge&logo=django&logoColor=1a1a1a" alt="Django" />
-  <img src="https://img.shields.io/badge/ERPNext-d4f5e9?style=for-the-badge" alt="ERPNext" />
+  <img src="https://img.shields.io/badge/Frappe-1a0f24?style=for-the-badge" alt="Frappe" />
+  <img src="https://img.shields.io/badge/Django-1a0f24?style=for-the-badge&logo=django&logoColor=E0B0FF" alt="Django" />
+  <img src="https://img.shields.io/badge/ERPNext-1a0f24?style=for-the-badge" alt="ERPNext" />
 </p>
 
-<h4>🗄️ Databases</h4>
+<h4>🍙 Databases</h4>
 <p>
-  <img src="https://img.shields.io/badge/SQL_Server-d6ecff?style=for-the-badge&logo=microsoftsqlserver&logoColor=1a1a1a" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/MySQL-d6ecff?style=for-the-badge&logo=mysql&logoColor=1a1a1a" alt="MySQL" />
+  <img src="https://img.shields.io/badge/SQL_Server-1a0f24?style=for-the-badge&logo=microsoftsqlserver&logoColor=E0B0FF" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/MySQL-1a0f24?style=for-the-badge&logo=mysql&logoColor=E0B0FF" alt="MySQL" />
 </p>
 
 <!-- ===================== PROJECTS ===================== -->
