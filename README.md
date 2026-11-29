@@ -37,15 +37,21 @@ Experienced in Python, backend development, and AI-driven applications, with han
 <!-- ===================== VISITOR COUNTER ===================== -->
 <h2>🧋 Visitor counter</h2>
 
+<p align="center">
+  <img src="https://count.getloli.com/@Ace-Esika?theme=moebooru" alt="Visitor counter" />
+</p>
+
+<!-- ===================== VISITOR COUNTER ===================== -->
+<h2>🧋 Visitor counter</h2>
+
 <table>
 <tr>
-<!--<td width="50%" valign="middle">
+<td width="50%" valign="middle">
 
 ```
 People who visited my profile :3
 Hehe~ another visitor has been caught.
 ```
--->
 
 </td>
 <td width="50%" align="center" valign="middle">
