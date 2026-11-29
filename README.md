@@ -3,10 +3,12 @@
   <img src="https://wsrv.nl/?url=i.pinimg.com/originals/d2/d8/4a/d2d84af7e4c6b6c33a606d3127f4d31e.gif&w=960&h=300&fit=cover&a=center&n=-1&output=gif" width="100%" alt="Anime eyes banner" />
 </p>
 
-<h1 align="center">🂡 Ace-Esika 🂡</h1>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=40&duration=2500&color=FFFFFF&center=true&vCenter=true&repeat=false&width=600&height=70&lines=Wake+up+to+reality" alt="Wake up to reality" />
+</p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F7A8C4&center=true&vCenter=true&width=520&lines=Hi!+I'm+Ace-Esika+%F0%9F%8C%B8;C%23+%7C+Python+%7C+PHP+%7C+Data+Science;Coding+by+day%2C+anime+by+night+%E2%9C%A8" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=520&lines=Hi!+%F0%9F%91%8B+I'm+Ace-Esika+%F0%9F%96%A4;C%23+%7C+Python+%7C+PHP+%7C+Data+Science;Coding+by+day%2C+anime+by+night+%E2%9C%A8" alt="Typing SVG" />
 </p>
 
 <!-- ===================== INTRO ===================== -->
@@ -14,7 +16,7 @@
 <tr>
 <td width="58%" valign="top">
 
-<h3>Hi! 👋 I'm Ace-Esika 🌙</h3>
+<h3>Hi! 👋 I'm Ace-Esika 🖤</h3>
 <i>Student developer · Data science explorer · Cat person 🐾</i>
 
 </td>
