@@ -48,8 +48,6 @@ Experienced in Python, backend development, and AI-driven applications, with han
 </p>
 <!-- ===================== SKILLS ===================== -->
 
-<p align="center">🐾 ─────── 🐱 ─────── 🂡 ─────── 🐈 ─────── 🐾</p>
-
 <h2>🐾 Skills</h2>
 
 <h4>🐈‍⬛ Programming Languages</h4>
