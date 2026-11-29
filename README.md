@@ -23,11 +23,11 @@
 </td>
 <td valign="middle">
 <p>
-🎓 Computer Science graduate from <b>American International University-Bangladesh</b> with a strong interest in
+Computer Science graduate from <b>American International University-Bangladesh</b> with a strong interest in
 <b>Artificial Intelligence</b>, <b>Machine Learning</b>, and <b>Natural Language Processing</b>.
 </p>
 <p>
-🐍 Experienced in Python, backend development, and AI-driven applications, with hands-on experience building
+Experienced in Python, backend development, and AI-driven applications, with hands-on experience building
 <b>RAG-based systems</b> and working with modern machine learning frameworks and tools.
 </p>
 </td>
