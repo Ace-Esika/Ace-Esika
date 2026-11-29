@@ -107,18 +107,18 @@
 <h2>📈 Power level</h2>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ace-Esika&show_icons=true&count_private=true&hide_border=true&bg_color=140005&title_color=FF1E3C&text_color=FFE3E6&icon_color=FF1E3C&ring_color=FF1E3C" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ace-Esika&layout=compact&hide_border=true&bg_color=140005&title_color=FF1E3C&text_color=FFE3E6" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ace-Esika&show_icons=true&count_private=true&bg_color=140005&title_color=FFFFFF&text_color=FFE3E6&icon_color=FF1E3C&ring_color=FF1E3C&border_color=800000" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ace-Esika&layout=compact&bg_color=140005&title_color=FFFFFF&text_color=FFE3E6&border_color=800000" alt="Top languages" />
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Ace-Esika&hide_border=true&background=140005&ring=FF1E3C&fire=FF1E3C&currStreakNum=FFE3E6&sideNums=FFE3E6&currStreakLabel=FF1E3C&sideLabels=FF1E3C&dates=C9A0A6&stroke=5A0A14" alt="Streak" />
+  <img src="https://streak-stats.demolab.com?user=Ace-Esika&background=140005&border=000000&ring=FF1E3C&fire=FF1E3C&currStreakNum=FFE3E6&sideNums=FFE3E6&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=C9A0A6&stroke=5A0A14" alt="Streak" />
 </p>
 
-<!-- ===================== METRICS (like image 3) ===================== -->
-<h2>🌌 Full metrics</h2>
+<!-- ===================== ACTIVITY ===================== -->
+<h2>🔥 Activity</h2>
 
 <p align="center">
-  <img src="./github-metrics.svg" alt="GitHub metrics" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ace-Esika&custom_title=Ace-Esika%27s%20Contribution%20Graph&title_color=FFFFFF&bg_color=140005&color=FFE3E6&line=FF1E3C&point=FFFFFF&area=true&area_color=FF1E3C&hide_border=false&border_color=800000&radius=6" width="100%" alt="Contribution graph" />
 </p>
 
 <!-- ===================== CUTIE COUNTER (like image 4) ===================== -->
