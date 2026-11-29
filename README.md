@@ -83,21 +83,21 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<b>🎬 <a href="https://github.com/Ace-Esika/HomeCinema">HomeCinema</a></b><br/>
+<a href="https://github.com/Ace-Esika/HomeCinema"><img src="https://img.shields.io/badge/HomeCinema-140005?style=for-the-badge&logo=dotnet&logoColor=FF1E3C" alt="HomeCinema" /></a><br/>
 <sub>C# streaming app inspired by Netflix and Prime Video.</sub>
 </td>
 <td width="50%" valign="top">
-<b>🧠 <a href="https://github.com/Ace-Esika/face_recognition">face_recognition</a></b><br/>
+<a href="https://github.com/Ace-Esika/face_recognition"><img src="https://img.shields.io/badge/face__recognition-140005?style=for-the-badge&logo=python&logoColor=FF1E3C" alt="face_recognition" /></a><br/>
 <sub>Face recognition with Python and Jupyter Notebook.</sub>
 </td>
 </tr>
 <tr>
 <td valign="top">
-<b>📊 <a href="https://github.com/Ace-Esika/Data_Science_EDGE_Project">Data_Science_EDGE_Project</a></b><br/>
+<a href="https://github.com/Ace-Esika/Data_Science_EDGE_Project"><img src="https://img.shields.io/badge/Data__Science__EDGE__Project-140005?style=for-the-badge&logo=jupyter&logoColor=FF1E3C" alt="Data_Science_EDGE_Project" /></a><br/>
 <sub>Data science project repository.</sub>
 </td>
 <td valign="top">
-<b>👁️ <a href="https://github.com/Ace-Esika/CVPR-MID">CVPR-MID</a></b><br/>
+<a href="https://github.com/Ace-Esika/CVPR-MID"><img src="https://img.shields.io/badge/CVPR--MID-140005?style=for-the-badge&logo=opencv&logoColor=FF1E3C" alt="CVPR-MID" /></a><br/>
 <sub>Computer vision and pattern recognition work.</sub>
 </td>
 </tr>
@@ -107,11 +107,11 @@
 <h2>📈 Power level</h2>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ace-Esika&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ace-Esika&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ace-Esika&show_icons=true&count_private=true&hide_border=true&bg_color=140005&title_color=FF1E3C&text_color=FFE3E6&icon_color=FF1E3C&ring_color=FF1E3C" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ace-Esika&layout=compact&hide_border=true&bg_color=140005&title_color=FF1E3C&text_color=FFE3E6" alt="Top languages" />
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Ace-Esika&theme=tokyonight&hide_border=true" alt="Streak" />
+  <img src="https://streak-stats.demolab.com?user=Ace-Esika&hide_border=true&background=140005&ring=FF1E3C&fire=FF1E3C&currStreakNum=FFE3E6&sideNums=FFE3E6&currStreakLabel=FF1E3C&sideLabels=FF1E3C&dates=C9A0A6&stroke=5A0A14" alt="Streak" />
 </p>
 
 <!-- ===================== METRICS (like image 3) ===================== -->
