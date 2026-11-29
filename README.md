@@ -22,7 +22,7 @@
   <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/2c49dedf-feb4-4647-9103-aba244abb2f4/d8s63p3-c017128a-3c74-4087-99dd-982405cc301e.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8yYzQ5ZGVkZi1mZWI0LTQ2NDctOTEwMy1hYmEyNDRhYmIyZjQvZDhzNjNwMy1jMDE3MTI4YS0zYzc0LTQwODctOTlkZC05ODI0MDVjYzMwMWUuanBnIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.1ygpZ2wM8VVam_Q6Or8FVdu6r2E2Fnk8HjEmIkNgad4" width="150" alt="Ace of Spades card" />
 </td>
 <td valign="middle">
-<h3> Hey, It's Esika!!! </h3>
+<h3 align="center">Hey, It's Esika!!!</h3>
 
 <p>
 Computer Science graduate from <b>American International University-Bangladesh</b> with a strong interest in
@@ -32,6 +32,7 @@ Computer Science graduate from <b>American International University-Bangladesh</
 Experienced in Python, backend development, and AI-driven applications, with hands-on experience building
 <b>RAG-based systems</b> and working with modern machine learning frameworks and tools.
 </p>
+<br/>
 </td>
 </tr>
 </table>
