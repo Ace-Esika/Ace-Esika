@@ -1,10 +1,8 @@
 <!-- ===================== BANNER ===================== -->
 <p align="center">
   <img src="https://wsrv.nl/?url=i.pinimg.com/originals/d2/d8/4a/d2d84af7e4c6b6c33a606d3127f4d31e.gif&w=960&h=300&fit=cover&a=center&n=-1&output=gif" width="100%" alt="Anime eyes banner" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=40&duration=2500&color=FFFFFF&center=true&vCenter=true&repeat=false&width=600&height=70&lines=Wake+up+to+reality" alt="Wake up to reality" />
+  <br/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=40&duration=2500&color=FFFFFF&center=true&vCenter=true&repeat=false&width=600&height=50&lines=Wake+up+to+reality" alt="Wake up to reality" />
 </p>
 
 <p align="center">
@@ -16,8 +14,8 @@
 <tr>
 <td width="58%" valign="top">
 
-<h3>Hi! I'm Ace-Esika 🖤</h3>
-<i>AI / ML engineer · Backend developer 🐾</i>
+<h3>Hi! 👋 I'm Ace-Esika 🖤</h3>
+<i>AI / ML engineer · Backend developer · Cat person 🐾</i>
 
 </td>
 <td width="42%" align="center" valign="middle">
@@ -39,11 +37,11 @@
 </td>
 <td valign="top">
 <p>
-Computer Science graduate from <b>American International University-Bangladesh</b> with a strong interest in
+🎓 Computer Science graduate from <b>American International University-Bangladesh</b> with a strong interest in
 <b>Artificial Intelligence</b>, <b>Machine Learning</b>, and <b>Natural Language Processing</b>.
 </p>
 <p>
-Experienced in Python, backend development, and AI-driven applications, with hands-on experience building
+🐍 Experienced in Python, backend development, and AI-driven applications, with hands-on experience building
 <b>RAG-based systems</b> and working with modern machine learning frameworks and tools.
 </p>
 </td>
