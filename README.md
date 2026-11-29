@@ -1,8 +1,7 @@
 <!-- ===================== BANNER ===================== -->
 <p align="center">
-  <img src="./assets/banner.png" width="100%" alt="Anime banner" />
+  <img src="./assets/banner.svg" width="100%" alt="Ace-Esika banner" />
 </p>
-<p align="left"><sub>Art by <a href="https://ARTIST_LINK">@ARTIST_NAME</a></sub></p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F7A8C4&center=true&vCenter=true&width=520&lines=Hi!+I'm+Ace-Esika+%F0%9F%8C%B8;C%23+%7C+Python+%7C+PHP+%7C+Data+Science;Coding+by+day%2C+anime+by+night+%E2%9C%A8" alt="Typing SVG" />
@@ -14,7 +13,7 @@
 <td width="58%" valign="top">
 
 <h3>Hi! 👋 I'm Ace-Esika 🌙</h3>
-<i>Student developer · Data science explorer · Anime enjoyer</i>
+<i>Student developer · Data science explorer · Cat person 🐾</i>
 
 </td>
 <td width="42%" align="center" valign="middle">
@@ -31,7 +30,7 @@
 <table>
 <tr>
 <td width="160" valign="top">
-  <img src="./assets/about.png" width="150" alt="About art" />
+  <img src="./assets/ace-card.svg" width="150" alt="Ace card" />
 </td>
 <td valign="top">
 <ul>
@@ -39,7 +38,7 @@
   <li><b>From:</b> [YOUR COUNTRY]</li>
   <li><b>Studying:</b> [YOUR UNIVERSITY / SUBJECT]</li>
   <li><b>Interests:</b> Web Development, Data Science, Computer Vision</li>
-  <li><b>Hobbies:</b> Anime, [HOBBY], [HOBBY]</li>
+  <li><b>Hobbies:</b> Anime, cats, [HOBBY]</li>
   <li><b>Languages:</b> [LANGUAGES YOU SPEAK]</li>
 </ul>
 </td>
@@ -47,6 +46,8 @@
 </table>
 
 <!-- ===================== TECH STACK ===================== -->
+<p align="center"><img src="./assets/cats.svg" width="100%" alt="cats" /></p>
+
 <h2>⚔️ Tech stack</h2>
 
 <p align="center">
@@ -117,6 +118,8 @@ Hehe~ another visitor has been caught.
 </table>
 
 <!-- ===================== CONTACT ===================== -->
+<p align="center"><img src="./assets/cats.svg" width="100%" alt="cats" /></p>
+
 <h2>📮 Contact</h2>
 
 <p>
