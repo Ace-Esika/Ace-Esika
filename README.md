@@ -10,7 +10,7 @@
 </p>
 
 <!-- ===================== INTRO ===================== -->
-<h3>Hi! I'm Ace-Esika 🖤</h3>
+<!--<h3>Hi! I'm Ace-Esika 🖤</h3>
 <i>AI / ML engineer · Backend developer · Cat person 🐾</i>
 
 <!-- ===================== ABOUT ===================== -->
