@@ -118,7 +118,7 @@
 <h2>🔥 Activity</h2>
 
 <p align="center">
-  <img src="<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ace-Esika&bg_color=140005&color=FFFFFF&line=FF1E3C&point=FFFFFF&area=true&area_color=FF1E3C&title_color=FFFFFF&hide_border=false&border_color=800000" width="100%" alt="Ace-Esika activity graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ace-Esika&theme=radical" width="100%" alt="Ace-Esika contribution graph" />
 </p>
 
 <!-- ===================== CUTIE COUNTER (like image 4) ===================== -->
